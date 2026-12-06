@@ -1,0 +1,6 @@
+{
+  "name": "AI Voice Studio",
+  "description": "Offline-first open-source AI Voice Studio for Bengali and English Text-to-Speech, Bangla-ASR speech recognition, subtitles, and local media workflows.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

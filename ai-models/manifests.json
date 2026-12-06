@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {
+      "id": "mithi-v1-edge",
+      "repository": "https://huggingface.co/Oomni/mithi-v1-edge",
+      "license": "Apache-2.0",
+      "sampleRate": 24000,
+      "parameters": "47.6M",
+      "browserRunnable": true,
+      "voices": [
+        "satvik",
+        "anirban",
+        "nakul",
+        "vasant",
+        "siddhant",
+        "charvi",
+        "ahana",
+        "vaidehi",
+        "malini",
+        "jahnavi"
+      ]
+    },
+    {
+      "id": "mithi-v2-flash",
+      "repository": "https://huggingface.co/Oomni/mithi-v2-flash",
+      "license": "Apache-2.0",
+      "sampleRate": 24000,
+      "parameters": "99.1M",
+      "browserRunnable": false,
+      "note": "Official repository provides PyTorch bf16 safetensors for Python/desktop execution."
+    },
+    {
+      "id": "whisper-tiny-onnx",
+      "repository": "https://huggingface.co/Xenova/whisper-tiny",
+      "license": "MIT",
+      "sampleRate": 16000,
+      "browserRunnable": false,
+      "note": "Prepared for Stage 3 Speech-to-Text and Subtitle Studio."
+    }
+  ]
+}
